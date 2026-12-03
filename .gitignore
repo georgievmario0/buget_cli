@@ -1,5 +1,4 @@
 ﻿budget_cli.exe
 *.o
 *.obj
-data/*.csv
 .vs/
